@@ -109,3 +109,39 @@ msgstr "Manual"
 msgctxt "selection:quality.control.rule,creation_moment:"
 msgid "Período de tiempo"
 msgstr "Període de temps"
+
+msgctxt "field:quality.control.rule-product.template,rule:"
+msgid "Rule"
+msgstr "Regla"
+
+msgctxt "field:quality.control.rule-product.template,template:"
+msgid "Template"
+msgstr "Plantilla"
+
+msgctxt "field:quality.control.rule-production.routing.operation,operation:"
+msgid "Operation"
+msgstr "Operació"
+
+msgctxt "field:quality.control.rule-production.routing.operation,rule:"
+msgid "Rule"
+msgstr "Regla"
+
+msgctxt "model:quality.control.rule,string:"
+msgid "Quality Control Rule"
+msgstr "Regla de control de qualitat"
+
+msgctxt "model:quality.control.rule-product.template,string:"
+msgid "Quality Control Rule - Product Template"
+msgstr "Regla de control de qualitat - plantilla de producte"
+
+msgctxt "model:quality.control.rule-production.routing.operation,string:"
+msgid "Quality Control Rule - Production Routing Operation"
+msgstr "Regla de control de qualitat - Operació de la ruta de producció"
+
+msgctxt "model:quality.template,string:"
+msgid "Quality Template"
+msgstr "Plantilla de qualitat"
+
+msgctxt "model:quality.template-product.template,string:"
+msgid "Quality Template - Product Template"
+msgstr "Plantilla de qualitat - plantilla de producte"
